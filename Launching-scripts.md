@@ -1,3 +1,13 @@
+> [!CAUTION]
+> **NOW REMOVED**
+>
+> Script support has been completed removed in v1.4.0. Octoprint offers a much more powerful option with the [Event Manager](https://docs.octoprint.org/en/master/events/index.html). Two new events are available: `plugin_octorant_before_notify` and `plugin_octorant_after_notify`. An `{event}` variable is available to know which event was triggered by OctoRant.
+
+> [!WARNING]
+> **Depreciation notice** 
+> 
+> As of v1.3.0+, those settings are now deprecated and will be removed in a further release of the plugin.
+
 OctoRant lets you configure external scripts to be executed before and after a message is sent to your Discord channel. Let's see how!
 
 ## Enable the flag in the configuration file.
